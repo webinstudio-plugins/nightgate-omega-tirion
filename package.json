@@ -1,0 +1,34 @@
+{
+  "name": "nightgate-omega-tirion",
+  "version": "1.0.0",
+  "description": "NightGate: Crash-safe autonomous overnight tech-debt, flaky-test & docs-drift crew built with Tirion, orchestrated on Omega, and gated by SonarQube Cloud.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs target-service/test/*.test.mjs",
+    "test:coverage": "node scripts/run-coverage.mjs",
+    "test:pull-the-plug": "node scripts/pull-the-plug-test.mjs",
+    "shift:demo": "node src/cli/run-shift.mjs --mode deterministic --offline",
+    "shift:overnight": "node src/cli/overnight-shift.mjs --hours 6.5 --interval-minutes 15 --crash-at-cycle 12"
+  },
+  "keywords": [
+    "omega",
+    "tirion",
+    "sonarqube",
+    "autonomous-agents",
+    "crash-recovery",
+    "night-shift"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webinstudio-plugins/nightgate-omega-tirion.git"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.4.0",
+    "@future-agi/omega-memory": "^1.4.0",
+    "@future-agi/omega-sdk": "^1.4.0"
+  }
+}
