@@ -34,6 +34,20 @@ export function parseEnvContent(content) {
 }
 
 /**
+ * Remove trailing forward slashes from a URL string in linear time (no regex backtracking).
+ *
+ * @param {string} value
+ * @returns {string}
+ */
+export function trimTrailingSlashes(value) {
+  let end = value.length;
+  while (end > 0 && value.codePointAt(end - 1) === 47) {
+    end -= 1;
+  }
+  return value.slice(0, end);
+}
+
+/**
  * Load .env from repoRoot into an isolated config object (merged with process.env,
  * where explicit process.env always takes precedence). Never logs or returns raw
  * tokens in serialized summaries.
@@ -73,7 +87,7 @@ export function loadNightGateConfig(options = {}) {
     targetServiceDir: path.resolve(repoRoot, get("NIGHTGATE_TARGET_DIR", "target-service")),
     mode,
     sonar: {
-      hostUrl: get("SONAR_HOST_URL", "https://sonarcloud.io").replace(/\/+$/, ""),
+      hostUrl: trimTrailingSlashes(get("SONAR_HOST_URL", "https://sonarcloud.io")),
       organization: get("SONAR_ORGANIZATION", "webinstudio-plugins"),
       projectKey: get("SONAR_PROJECT_KEY", "webinstudio-plugins_nightgate-omega-tirion"),
       token: get("SONAR_TOKEN", ""),

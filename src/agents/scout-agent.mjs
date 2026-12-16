@@ -31,8 +31,8 @@ export function extractExportedSymbols(sourceText) {
     if (line.startsWith("export") && braceStart > -1 && braceEnd > braceStart) {
       const inner = line.slice(braceStart + 1, braceEnd);
       for (const token of inner.split(",")) {
-        const parts = token.trim().split(/\s+as\s+/);
-        const exportedName = (parts[1] ?? parts[0] ?? "").trim();
+        const words = token.trim().split(/\s+/).filter(Boolean);
+        const exportedName = words.length >= 3 && words[1] === "as" ? words[2] : (words[0] ?? "");
         if (/^[A-Za-z_$][A-Za-z0-9_$]*$/.test(exportedName)) {
           symbols.add(exportedName);
         }

@@ -1,7 +1,38 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+import { trimTrailingSlashes } from "../config/env.mjs";
 
 const execFileAsync = promisify(execFile);
+
+/**
+ * Parse a `tirion vortex status --json` payload into a normalized probe object.
+ *
+ * @param {string} rawStdout
+ */
+function parseVortexPayload(rawStdout) {
+  const parsed = JSON.parse(String(rawStdout).trim());
+  const phase = parsed.data?.phase ?? "unknown";
+  return {
+    available: phase === "ready",
+    phase,
+    message: parsed.data?.message ?? "Checked Tirion Vortex status.",
+    source: parsed.data?.source ?? "tirion-cli",
+    fallbackBridge: phase === "ready" ? null : "sonarqube-web-api",
+  };
+}
+
+/**
+ * Safely attempt to parse Vortex JSON emitted on stdout when CLI exits non-zero.
+ *
+ * @param {string} rawStdout
+ */
+function tryParseVortexPayload(rawStdout) {
+  try {
+    return parseVortexPayload(rawStdout);
+  } catch {
+    return null;
+  }
+}
 
 /**
  * Build Basic Auth header for SonarQube Cloud Web API when a token is provided.
@@ -61,7 +92,7 @@ export class SonarQubeClient {
    * @param {Function} [options.execImpl]
    */
   constructor(options = {}) {
-    this.hostUrl = (options.hostUrl ?? "https://sonarcloud.io").replace(/\/+$/, "");
+    this.hostUrl = trimTrailingSlashes(options.hostUrl ?? "https://sonarcloud.io");
     this.organization = options.organization ?? "webinstudio-plugins";
     this.projectKey = options.projectKey ?? "webinstudio-plugins_nightgate-omega-tirion";
     this.token = options.token ?? "";
@@ -163,16 +194,14 @@ export class SonarQubeClient {
         timeout: 8000,
         windowsHide: true,
       });
-      const parsed = JSON.parse(String(stdout).trim());
-      const phase = parsed.data?.phase ?? "unknown";
-      return {
-        available: phase === "ready",
-        phase,
-        message: parsed.data?.message ?? "Checked Tirion Vortex status.",
-        source: parsed.data?.source ?? "tirion-cli",
-        fallbackBridge: phase === "ready" ? null : "sonarqube-web-api",
-      };
+      return parseVortexPayload(stdout);
     } catch (error) {
+      if (error.stdout) {
+        const parsedFromStdout = tryParseVortexPayload(error.stdout);
+        if (parsedFromStdout) {
+          return parsedFromStdout;
+        }
+      }
       return {
         available: false,
         phase: "unavailable",

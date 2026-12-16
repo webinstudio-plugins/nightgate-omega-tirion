@@ -3,10 +3,6 @@ import crypto from "node:crypto";
 /**
  * Normalize raw incoming webhook payloads into a canonical internal envelope.
  *
- * NOTE (Baseline Commit 1): Intentionally contains two low-risk maintainability
- * smells (`var` declaration and unused variable) that SonarQube Cloud detects
- * and our headless Tirion remediation session fixes cleanly in Commit 2.
- *
  * @param {object} rawEvent
  */
 export function normalizeWebhookEvent(rawEvent) {
@@ -14,8 +10,7 @@ export function normalizeWebhookEvent(rawEvent) {
     throw new TypeError("Webhook event must be a non-null object.");
   }
 
-  var normalizedType = String(rawEvent.type ?? "unknown").trim().toLowerCase();
-  const legacyDebugFlag = false;
+  const normalizedType = String(rawEvent.type ?? "unknown").trim().toLowerCase();
   const source = String(rawEvent.source ?? "external").trim().toLowerCase();
   const id = String(rawEvent.id ?? "").trim();
   if (!id) {

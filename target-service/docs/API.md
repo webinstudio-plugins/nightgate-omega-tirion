@@ -26,3 +26,7 @@ Verifies an incoming HMAC-SHA256 signature using constant-time comparison (`cryp
 ## `normalizeWebhookEvent`
 
 Validates and normalizes raw incoming webhook events into canonical NightGate envelopes.
+
+## `extractEventFingerprint`
+
+Computes a stable SHA-256 hex deduplication fingerprint for a normalized webhook event envelope.

@@ -92,4 +92,19 @@ test("SonarQubeClient degrades cleanly on network errors and supports offline mo
   assert.equal(degradedSnap.reachable, false);
   assert.equal(degradedSnap.qualityGate.status, "UNREACHABLE");
   assert.equal(degradedSnap.vortex.fallbackBridge, "sonarqube-web-api");
+
+  // Also test non-zero tirion vortex exit that still writes valid JSON to stdout
+  const vortexDisabledClient = new SonarQubeClient({
+    execImpl: async () => {
+      const err = new Error("exit 1");
+      err.stdout = JSON.stringify({
+        data: { phase: "disabled", message: "Vortex is off.", source: "settings" },
+      });
+      throw err;
+    },
+  });
+  const vortex = await vortexDisabledClient.probeTirionVortex(process.cwd());
+  assert.equal(vortex.available, false);
+  assert.equal(vortex.phase, "disabled");
+  assert.equal(vortex.fallbackBridge, "sonarqube-web-api");
 });
