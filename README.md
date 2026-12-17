@@ -3,6 +3,8 @@
 **Crash-safe autonomous overnight tech-debt, flaky-test & docs-drift crew built with [Tirion](https://tirion.dev), orchestrated on [Omega](https://docs.futureagi.com/docs/omega), and gated by [SonarQube Cloud](https://sonarcloud.io/project/overview?id=webinstudio-plugins_nightgate-omega-tirion).**
 
 ### Live Links & Verified 6.50-Hour Unattended Overnight Proof
+- **2m 34s Live 1080p Demo Video (Morning Report + Live SonarQube Cloud Gate + OS `SIGKILL` Pull-the-Plug Test + Headless Tirion Remediation):**
+  https://youtu.be/dVBX08vhazc
 - **Interactive Morning Report Dashboard (`Best Morning Report`):**
   https://nightgate-shift.pages.dev/
 - **Live SonarQube Cloud Quality Gate (`OK` · `95.1%` coverage · `0` bugs / `0` vulns / `0` code smells · `3 → 0` remediated):**
