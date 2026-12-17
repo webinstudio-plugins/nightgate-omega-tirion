@@ -2,6 +2,17 @@
 
 **Crash-safe autonomous overnight tech-debt, flaky-test & docs-drift crew built with [Tirion](https://tirion.dev), orchestrated on [Omega](https://docs.futureagi.com/docs/omega), and gated by [SonarQube Cloud](https://sonarcloud.io/project/overview?id=webinstudio-plugins_nightgate-omega-tirion).**
 
+### Live Links & Verified 6.50-Hour Unattended Overnight Proof
+- **Interactive Morning Report Dashboard (`Best Morning Report`):**
+  https://nightgate-shift.pages.dev/
+- **Live SonarQube Cloud Quality Gate (`OK` · `95.1%` coverage · `0` bugs / `0` vulns / `0` code smells · `3 → 0` remediated):**
+  https://sonarcloud.io/project/overview?id=webinstudio-plugins_nightgate-omega-tirion
+- **Real 6.50-Hour Unattended Shift (`27 / 27` cycles, `2026-12-16T19:14:17Z` → `2026-12-17T01:44:27Z`, Cycle 12 real OS `SIGKILL` on PID `66064` → resumed from Step 3/6 with `0` duplicate side effects):**
+  - Executive report: [docs/overnight-shift-2026-12-17/morning-report.md](docs/overnight-shift-2026-12-17/morning-report.md)
+  - Timestamped shift log: [docs/overnight-shift-2026-12-17/night-shift.log](docs/overnight-shift-2026-12-17/night-shift.log)
+  - Cycle 12 `SIGKILL` recovery checkpoint & idempotency ledger: [docs/overnight-shift-2026-12-17/cycle12-sigkill-recovery/](docs/overnight-shift-2026-12-17/cycle12-sigkill-recovery/)
+  - Headless Tirion remediation JSONL (`sess_b3759b7c8c3134be`, `150` `PromptWireEvent` lines): [docs/tirion-sessions/](docs/tirion-sessions/)
+
 NightGate runs unattended overnight shifts that scan your repository for SonarQube Cloud issues, flaky test suites, and docs-vs-code API drift; enforce strict safety boundaries so security/auth/schema code is **never** auto-merged; dispatch low-risk remediation to headless **Tirion** supervised by **Omega**; revert automatically if any test or Quality Gate check fails; survive abrupt `SIGKILL` crashes with **zero duplicate side effects**; and leave an honest executive **Morning Report** on your desk by sunrise.
 
 ---
