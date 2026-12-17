@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "shiftId": "overnight-2026-12-17-live-c12",
+  "updatedAt": "2026-12-16T22:00:07.956Z",
+  "pid": 38940,
+  "status": "completed",
+  "lastCompletedStep": 6,
+  "nextStep": null,
+  "verdict": "APPROVED_READY",
+  "crashRecovery": {
+    "recovered": true,
+    "previousPid": 66064,
+    "crashedAt": "2026-12-16T22:00:02.854Z",
+    "recoveredAt": "2026-12-16T22:00:05.472Z",
+    "resumedFromStep": 3,
+    "totalSteps": 6,
+    "replayedStepIds": [
+      "step-1-scout",
+      "step-2-triage"
+    ],
+    "takenOverStepIds": [
+      "step-3-tirion"
+    ],
+    "omegaRecoveryDecision": "needs_review"
+  },
+  "idempotencyAudit": {
+    "totalEffects": 6,
+    "uniqueKeys": 6,
+    "duplicateCount": 0,
+    "duplicates": []
+  }
+}

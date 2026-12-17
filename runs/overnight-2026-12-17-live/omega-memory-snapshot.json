@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "workspaceId": "nightgate-omega-tirion",
+  "updatedAt": "2026-12-17T01:44:27.127Z",
+  "entries": [
+    {
+      "id": "mem_9043887d-6e2b-420c-b0d1-43446aaecb75",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c01 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c01",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T19:14:19.939Z"
+    },
+    {
+      "id": "mem_68154828-7a6d-4a62-8b07-25194607f50e",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c02 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c02",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T19:29:23.542Z"
+    },
+    {
+      "id": "mem_8acfbd64-b83f-41f5-a62d-cd9c8b02c04c",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c03 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c03",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T19:44:26.879Z"
+    },
+    {
+      "id": "mem_94962973-8b13-438d-bf1a-06987f78fb5c",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c04 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c04",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T19:59:33.554Z"
+    },
+    {
+      "id": "mem_c7e81776-a0a9-4fcb-b50c-ed2c9a2840b4",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c05 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c05",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T20:14:37.325Z"
+    },
+    {
+      "id": "mem_7d057f46-bb2e-4717-b42f-0ac46bfbd94f",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c06 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c06",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T20:29:40.585Z"
+    },
+    {
+      "id": "mem_ee6c0552-2940-4ad3-8c82-0a250e8de2a4",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c07 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c07",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T20:44:44.160Z"
+    },
+    {
+      "id": "mem_25cb50c7-4e31-4ddb-8dae-4c8f07be6feb",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c08 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c08",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T20:59:47.629Z"
+    },
+    {
+      "id": "mem_8d556028-846c-4e14-8dbd-854651902d85",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c09 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c09",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T21:14:50.925Z"
+    },
+    {
+      "id": "mem_2b7ce777-627d-408e-b8dc-b183b5149d99",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c10 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c10",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T21:29:53.649Z"
+    },
+    {
+      "id": "mem_4f82b6e5-a397-4ed9-b313-af563f8f4f4e",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c11 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c11",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T21:44:56.878Z"
+    },
+    {
+      "id": "mem_ae283e18-9ab8-4349-9ae7-97adbb7381b2",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c12 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c12",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T22:00:07.925Z"
+    },
+    {
+      "id": "mem_47d01c5b-17e8-4d5d-abd8-c278862a3309",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c13 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c13",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T22:15:11.156Z"
+    },
+    {
+      "id": "mem_db9c4c21-9d55-4478-9df9-188d7c6cb993",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c14 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c14",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T22:30:14.498Z"
+    },
+    {
+      "id": "mem_1b1941eb-e2e6-40c1-82d6-dad09f9de381",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c15 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c15",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T22:45:17.685Z"
+    },
+    {
+      "id": "mem_06620bfd-528c-4899-8616-0f20a0962475",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c16 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c16",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T23:00:22.176Z"
+    },
+    {
+      "id": "mem_d6eddb4a-a9ee-4f2d-83cf-ced5b16e73b9",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c17 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c17",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T23:15:27.398Z"
+    },
+    {
+      "id": "mem_f958856c-223d-41f7-b599-d118a1db71cb",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c18 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c18",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T23:30:33.721Z"
+    },
+    {
+      "id": "mem_9f326b7a-06fe-498c-a367-b9c4a03bb56e",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c19 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c19",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-16T23:45:39.123Z"
+    },
+    {
+      "id": "mem_0d5fcddc-0f52-4732-902a-ce00a71abba0",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c20 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c20",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T00:00:43.110Z"
+    },
+    {
+      "id": "mem_376ad0c0-58a3-4ed7-840d-3072c82bb5e5",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c21 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c21",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T00:15:46.492Z"
+    },
+    {
+      "id": "mem_e8ec5d62-7427-4757-8b46-2001c83778ec",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c22 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c22",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T00:30:51.569Z"
+    },
+    {
+      "id": "mem_12c20f33-3fe7-4e37-b556-fce347375ce6",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c23 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c23",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T00:45:55.852Z"
+    },
+    {
+      "id": "mem_e0e54663-26d2-4af1-8788-08690aa6ce2f",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c24 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c24",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T01:01:10.712Z"
+    },
+    {
+      "id": "mem_e7258b3c-d53f-4dbb-8633-c212b587c1b8",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c25 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c25",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T01:16:27.079Z"
+    },
+    {
+      "id": "mem_eb21f8fb-a332-4f70-b2db-ef876928276d",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c26 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c26",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T01:31:31.410Z"
+    },
+    {
+      "id": "mem_ad5b563f-49a1-4224-b3c8-d376adcd357f",
+      "agentId": "durable-orchestrator",
+      "type": "episodic",
+      "content": "Shift overnight-2026-12-17-live-c27 verdict=APPROVED_READY, findings=0, humanEscalations=0, gate=OK.",
+      "tags": [
+        "shift-outcome",
+        "approved_ready"
+      ],
+      "importance": 0.85,
+      "metadata": {
+        "shiftId": "overnight-2026-12-17-live-c27",
+        "verdict": "APPROVED_READY"
+      },
+      "recordedAt": "2026-12-17T01:44:27.127Z"
+    }
+  ]
+}

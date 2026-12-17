@@ -1,0 +1,58 @@
+[2026-12-16T19:14:17.038Z] [INFO] Overnight patrol overnight-2026-12-17-live started (targetHours=6.5, intervalMs=900000, plannedCycles=27, crashAtCycle=12, offline=false).
+[2026-12-16T19:14:19.974Z] [INFO] Shift overnight-2026-12-17-live-c01 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T19:14:19.998Z] [INFO] Cycle 1/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=0.00h
+[2026-12-16T19:29:23.578Z] [INFO] Shift overnight-2026-12-17-live-c02 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T19:29:23.598Z] [INFO] Cycle 2/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=0.25h
+[2026-12-16T19:44:26.905Z] [INFO] Shift overnight-2026-12-17-live-c03 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T19:44:26.931Z] [INFO] Cycle 3/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=0.50h
+[2026-12-16T19:59:33.584Z] [INFO] Shift overnight-2026-12-17-live-c04 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T19:59:33.628Z] [INFO] Cycle 4/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=0.75h
+[2026-12-16T20:14:37.360Z] [INFO] Shift overnight-2026-12-17-live-c05 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T20:14:37.382Z] [INFO] Cycle 5/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=1.01h
+[2026-12-16T20:29:40.632Z] [INFO] Shift overnight-2026-12-17-live-c06 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T20:29:40.660Z] [INFO] Cycle 6/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=1.26h
+[2026-12-16T20:44:44.186Z] [INFO] Shift overnight-2026-12-17-live-c07 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T20:44:44.201Z] [INFO] Cycle 7/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=1.51h
+[2026-12-16T20:59:47.651Z] [INFO] Shift overnight-2026-12-17-live-c08 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T20:59:47.667Z] [INFO] Cycle 8/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=1.76h
+[2026-12-16T21:14:50.954Z] [INFO] Shift overnight-2026-12-17-live-c09 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T21:14:50.972Z] [INFO] Cycle 9/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=2.01h
+[2026-12-16T21:29:53.676Z] [INFO] Shift overnight-2026-12-17-live-c10 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T21:29:53.690Z] [INFO] Cycle 10/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=2.26h
+[2026-12-16T21:44:56.900Z] [INFO] Shift overnight-2026-12-17-live-c11 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T21:44:56.914Z] [INFO] Cycle 11/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=2.51h
+[2026-12-16T21:59:56.927Z] [WARN] Cycle 12: triggering scheduled mid-shift SIGKILL crash-and-resume drill (overnight-2026-12-17-live-c12).
+[2026-12-16T22:00:05.472Z] [WARN] Crash recovery activated for overnight-2026-12-17-live-c12: previous PID 66064 crashed at 2026-12-16T22:00:02.854Z; picking up again from step 3 of 6.
+[2026-12-16T22:00:07.949Z] [INFO] Shift overnight-2026-12-17-live-c12 completed: verdict=APPROVED_READY gate=OK dupEffects=0 | recovered from step 3/6
+[2026-12-16T22:00:08.002Z] [INFO] Cycle 12/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=2.76h
+[2026-12-16T22:15:11.178Z] [INFO] Shift overnight-2026-12-17-live-c13 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T22:15:11.193Z] [INFO] Cycle 13/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=3.02h
+[2026-12-16T22:30:14.523Z] [INFO] Shift overnight-2026-12-17-live-c14 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T22:30:14.540Z] [INFO] Cycle 14/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=3.27h
+[2026-12-16T22:45:17.711Z] [INFO] Shift overnight-2026-12-17-live-c15 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T22:45:17.728Z] [INFO] Cycle 15/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=3.52h
+[2026-12-16T23:00:22.218Z] [INFO] Shift overnight-2026-12-17-live-c16 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T23:00:22.261Z] [INFO] Cycle 16/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=3.77h
+[2026-12-16T23:15:27.449Z] [INFO] Shift overnight-2026-12-17-live-c17 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T23:15:27.470Z] [INFO] Cycle 17/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=4.02h
+[2026-12-16T23:30:33.764Z] [INFO] Shift overnight-2026-12-17-live-c18 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T23:30:33.802Z] [INFO] Cycle 18/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=4.27h
+[2026-12-16T23:45:39.176Z] [INFO] Shift overnight-2026-12-17-live-c19 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-16T23:45:39.197Z] [INFO] Cycle 19/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=4.52h
+[2026-12-17T00:00:43.154Z] [INFO] Shift overnight-2026-12-17-live-c20 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T00:00:43.186Z] [INFO] Cycle 20/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=4.77h
+[2026-12-17T00:15:46.527Z] [INFO] Shift overnight-2026-12-17-live-c21 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T00:15:46.551Z] [INFO] Cycle 21/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=5.02h
+[2026-12-17T00:30:51.605Z] [INFO] Shift overnight-2026-12-17-live-c22 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T00:30:51.630Z] [INFO] Cycle 22/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=5.28h
+[2026-12-17T00:45:55.915Z] [INFO] Shift overnight-2026-12-17-live-c23 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T00:45:55.944Z] [INFO] Cycle 23/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=5.53h
+[2026-12-17T01:01:10.884Z] [INFO] Shift overnight-2026-12-17-live-c24 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T01:01:11.000Z] [INFO] Cycle 24/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=5.78h
+[2026-12-17T01:16:27.331Z] [INFO] Shift overnight-2026-12-17-live-c25 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T01:16:27.782Z] [INFO] Cycle 25/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=6.04h
+[2026-12-17T01:31:31.452Z] [INFO] Shift overnight-2026-12-17-live-c26 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T01:31:31.477Z] [INFO] Cycle 26/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=6.29h
+[2026-12-17T01:44:27.297Z] [INFO] Shift overnight-2026-12-17-live-c27 completed: verdict=APPROVED_READY gate=OK dupEffects=0
+[2026-12-17T01:44:27.384Z] [INFO] Cycle 27/27 done: gate=OK verdict=APPROVED_READY findings=0 elapsed=6.50h
+[2026-12-17T01:44:27.415Z] [INFO] Overnight patrol overnight-2026-12-17-live completed: 27 cycles in 6.50h. Report written to runs\live-overnight-2026-12-17\morning-report.md

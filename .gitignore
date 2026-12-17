@@ -8,3 +8,5 @@ coverage/
 *.tmp
 runs/*
 !runs/.gitkeep
+!runs/overnight-2026-12-17-live/
+!runs/overnight-2026-12-17-live/**
